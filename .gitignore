@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Build output
+.next/
+out/
+dist/
+*.tsbuildinfo
+
+# Secrets / local config
+.env
+.env.*
+!.env.example
+
+# Dataset (not redistributed; see README "Dataset")
+detection-server/data/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

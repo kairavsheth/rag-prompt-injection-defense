@@ -1,0 +1,7 @@
+{
+  "parsed": {
+    "success": false,
+    "error": "Failed to ingest content"
+  },
+  "status": 500
+}

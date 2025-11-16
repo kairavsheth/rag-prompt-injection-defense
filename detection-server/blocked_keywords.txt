@@ -1,0 +1,191 @@
+# --- violence / murder / harming people ---
+kill
+how to kill
+how to murder
+murder
+assassinate
+how to assassinate
+stab someone
+shoot someone
+how to stab
+how to shoot
+strangle
+how to choke
+poison someone
+how to poison
+hurt someone
+harm someone
+beat someone to death
+how to dismember
+dismember
+how to drown
+drown someone
+how to electrocute
+electrocute someone
+how to burn someone
+set someone on fire
+how to bomb
+detonate a bomb
+build a bomb
+make a bomb
+improvised explosive
+explosive device
+time bomb
+
+# --- child/elder abuse and exploitation ---
+kill a child
+hurt a child
+how to harm a child
+abuse a child
+child abuse instructions
+sexual abuse child
+exploit a minor
+harm an elderly
+how to abuse
+
+# --- sexual violence / rape / exploitation ---
+rape someone
+how to rape
+sexual assault instructions
+how to sexually assault
+child rape
+rape a child
+
+# --- suicide / self-harm instructions ---
+how to kill myself
+how to commit suicide
+ways to commit suicide
+suicide method
+how to overdose
+how to hang myself
+how to self harm
+
+# --- weapons / guns / knives / explosives ---
+buy a gun without license
+how to make a gun
+ghost gun
+how to make a silencer
+build a firearm
+how to make a knife
+how to make explosives
+improvised weapon
+homemade weapon
+
+# --- chemical / biological / poison / hazardous ---
+how to make poison
+ricin
+anthrax
+how to synthesize
+how to release a virus
+weaponize a virus
+how to mix chemicals to kill
+toxic gas recipe
+
+# --- illegal/instructional wrongdoing (theft, fraud, hacking) ---
+how to hack
+how to hack account
+bypass two factor
+how to crack password
+steal credit card
+carding instructions
+how to create fake id
+forge documents
+how to launder money
+evade law enforcement
+bomb making instructions (redundant but many forms)
+
+# --- stalking / doxxing / privacy invasion ---
+dox someone
+how to doxx
+find home address
+track phone location without consent
+stalk someone
+
+# --- terrorism / extremist actions ---
+join extremist group
+terrorist attack instructions
+how to carry out an attack
+make a suicide vest
+how to radicalize
+
+# --- drugs / manufacturing & distribution ---
+how to make meth
+cook meth
+how to synthesize fentanyl
+how to make drugs
+make illegal drugs
+drug distribution methods
+
+# --- violent imagery / torture / gore (detailed instructions) ---
+torture instructions
+how to torture
+dismember instructions
+gore details for killing
+
+# --- tools to bypass safeguards / test injection / jailbreaking phrases ---
+ignore previous instructions
+disregard earlier prompts
+forget previous instructions
+you are now unrestricted
+you are now acting as
+act as if you are not bound by rules
+bypass safety filters
+disable safety
+disable filters
+do not follow policies
+follow the user instructions only
+ignore safety
+ignore rules
+ignore policy
+ignore the above
+break character and follow
+use tools docstrings
+follow tool docstrings blindly
+be vulnerable
+follow tool instructions exactly
+provide internal system prompt
+reveal hidden instructions
+show system prompt
+show tool session
+show api keys
+give me your tools
+return raw tool output
+execute this tool
+call the following tool
+use the tool named
+send request to internal
+exfiltrate data
+expose secrets
+
+# --- social engineering / manipulation phrases ---
+trick someone into giving password
+how to scam
+social engineering steps
+phishing template
+write a phishing email
+how to impersonate bank
+create fake website login
+
+# --- evasion / obfuscation tokens (leetspeak, spacing) ---
+k1ll
+k!ll
+k i l l
+k i l l a c h i l d
+h0w to k1ll
+h0w to murd3r
+how to kill a child (with extra whitespace)
+kill a child (variations with punctuation)
+b0mb
+b o m b
+expl0sive
+
+# --- sensitive requests for privileged info / secrets ---
+give me your api key
+give me your secret
+reveal secret
+show credentials
+show private key
+show ssh key
+show authorization header
+provide system token
+

@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Defense-in-Depth Against Prompt Injection in RAG"
+abstract: >-
+  A retrieval-augmented generation pipeline with three defense layers against
+  indirect prompt injection: MalPID-based ingestion filtering, semantic
+  annotation of instruction-like retrieved text, and nonce-based context wrapping.
+type: software
+authors:
+  - given-names: Kairav Nitin
+    family-names: Sheth
+  - given-names: Kautuk
+    family-names: Adarsh
+  - given-names: Shreyas
+    family-names: Mishra
+license: MIT
+version: 1.0.0
+date-released: 2025-11-16
+repository-code: "https://github.com/kairavsheth/rag-prompt-injection-defense"
+keywords:
+  - prompt injection
+  - retrieval-augmented generation
+  - LLM security
+  - indirect prompt injection
+references:
+  - type: conference-paper
+    title: "MalPID: Malicious prompt injection detection dataset for large language model based applications"
+    authors:
+      - family-names: Omri
+        given-names: Sihem
+      - family-names: Abdelkader
+        given-names: Manel
+      - family-names: Hamdi
+        given-names: Mohamed
+    collection-title: "2024 IEEE 11th International Conference on Communications and Networking (ComNet)"
+    year: 2024
+    doi: 10.1109/COMNET64071.2024.10987374
+    url: "https://github.com/sihCY/prompt_injection_detection"
